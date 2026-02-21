@@ -1,0 +1,91 @@
+{
+  "nav": {
+    "home": "Bosh sahifa",
+    "news": "Yangiliklar",
+    "documents": "Normativ hujjatlar",
+    "leadership": "Rahbariyat",
+    "map": "Interaktiv xarita",
+    "analytics": "Tahlil",
+    "info": "Qo'shimcha ma'lumotlar",
+    "contact": "Aloqa",
+    "search": "Qidirish...",
+    "searchPlaceholder": "Barcha bo'limlar bo'yicha qidirish..."
+  },
+  "hero": {
+    "latestNews": "So'nggi yangiliklar",
+    "readMore": "Batafsil",
+    "viewAll": "Barcha yangiliklar"
+  },
+  "leadership": {
+    "title": "Rahbariyat",
+    "subtitle": "Xalqqa xizmat qilishga bag'ishlangan rahbariyat jamoamiz",
+    "viewDetails": "Batafsil",
+    "position": "Lavozim",
+    "address": "Manzil",
+    "viewAll": "Barcha rahbariyat"
+  },
+  "analytics": {
+    "title": "Tahlil",
+    "subtitle": "Ma'lumotlarga asoslangan tahlil va statistika",
+    "viewDetails": "Batafsil tahlil",
+    "yearlyData": "Yillik statistika",
+    "monthlyData": "Oylik ma'lumotlar",
+    "growth": "O'sish",
+    "visitors": "Tashrif buyuruvchilar",
+    "documents": "Qayta ishlangan hujjatlar",
+    "requests": "Qayta ishlangan so'rovlar"
+  },
+  "contact": {
+    "title": "Biz bilan bog'lanish",
+    "subtitle": "Jamoamiz bilan bog'laning",
+    "name": "To'liq ism",
+    "email": "Elektron pochta",
+    "phone": "Telefon raqami",
+    "phonePlaceholder": "Ixtiyoriy",
+    "message": "Xabaringiz",
+    "messagePlaceholder": "Sizga qanday yordam bera olamiz?",
+    "submit": "Xabar yuborish",
+    "success": "Xabar muvaffaqiyatli yuborildi!",
+    "error": "Xabar yuborishda xatolik. Iltimos, qayta urinib ko'ring."
+  },
+  "footer": {
+    "about": "Biz haqimizda",
+    "aboutText": "Biz jamoatchilikka shaffoflik, samaradorlik va halollik bilan xizmat qilishga bag'ishlanganmiz.",
+    "quickLinks": "Tezkor havolalar",
+    "contactInfo": "Aloqa ma'lumotlari",
+    "address": "123 Hukumat tumani, Poytaxt",
+    "phone": "+998 71 123 45 67",
+    "email": "info@gov.example.com",
+    "followUs": "Bizni kuzating",
+    "rights": "Barcha huquqlar himoyalangan."
+  },
+  "documents": {
+    "title": "Normativ hujjatlar",
+    "subtitle": "Rasmiy hujjatlar va qoidalar",
+    "download": "Yuklab olish",
+    "viewOnline": "Onlayn ko'rish",
+    "category": "Kategoriya",
+    "date": "Sana",
+    "size": "Hajmi"
+  },
+  "map": {
+    "title": "Interaktiv xarita",
+    "subtitle": "Ofislarimiz va ob'yektlarimizni toping",
+    "selectRegion": "Viloyatni tanlang",
+    "details": "Tafsilotlar"
+  },
+  "common": {
+    "loading": "Yuklanmoqda...",
+    "error": "Xatolik yuz berdi",
+    "tryAgain": "Qayta urinish",
+    "back": "Orqaga",
+    "next": "Keyingi",
+    "previous": "Oldingi",
+    "close": "Yopish",
+    "open": "Ochish",
+    "language": "Til",
+    "theme": "Mavzu",
+    "lightMode": "Yorug' rejim",
+    "darkMode": "Qorong'u rejim"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "nav": {
+    "home": "Home",
+    "news": "News",
+    "documents": "Regulatory Documents",
+    "leadership": "Leadership",
+    "map": "E-tender",
+    "info": "Additional Information",
+    "contact": "Contact",
+    "search": "Search...",
+    "searchPlaceholder": "Search across all sections..."
+  },
+  "hero": {
+    "latestNews": "Latest News",
+    "readMore": "Read More",
+    "viewAll": "View All News"
+  },
+  "leadership": {
+    "title": "Leadership",
+    "subtitle": "Our management team dedicated to public yservice",
+    "viewDetails": "View Details",
+    "position": "Position",
+    "address": "Address",
+    "viewAll": "View All Leadership"
+  },
+ 
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Get in touch with our team",
+    "name": "Full Name",
+    "email": "Email Address",
+    "phone": "Phone Number",
+    "phonePlaceholder": "Optional",
+    "message": "Your Message",
+    "messagePlaceholder": "How can we help you?",
+    "submit": "Send Message",
+    "success": "Message sent successfully!",
+    "error": "Failed to send message. Please try again."
+  },
+  "footer": {
+    "about": "About Us",
+    "aboutText": "We are dedicated to serving the public with transparency, efficiency, and integrity.",
+    "quickLinks": "Quick Links",
+    "contactInfo": "Contact Information",
+    "address": "123 Government District, Capital City",
+    "phone": "+998 71 123 45 67",
+    "email": "info@gov.example.com",
+    "followUs": "Follow Us",
+    "rights": "All rights reserved."
+  },
+  "documents": {
+    "title": "Regulatory Documents",
+    "subtitle": "Official documents and regulations",
+    "download": "Download",
+    "viewOnline": "View Online",
+    "category": "Category",
+    "date": "Date",
+    "size": "Size"
+  },
+  "map": {
+    "title": "E-tender",
+    "subtitle": "Find our offices and facilities",
+    "selectRegion": "Select a region",
+    "details": "Details"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "tryAgain": "Try Again",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "close": "Close",
+    "open": "Open",
+    "language": "Language",
+    "theme": "Theme",
+    "lightMode": "Light Mode",
+    "darkMode": "Dark Mode"
+  }
+}
